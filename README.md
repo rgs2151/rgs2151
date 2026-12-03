@@ -1,6 +1,6 @@
 ### Hi there, I’m Rudra 👋
 
-I specialize in Machine Learning and Neural Engineering with a background in statistics.
+I study information processing in biological and artificial neural networks.
 
 
 ![](https://komarev.com/ghpvc/?username=rgs2151&color=ff69b4)
